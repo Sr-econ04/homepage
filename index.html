@@ -2,29 +2,136 @@
 <html lang="ja">
 
 <head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-ZQ1KPXKNYR"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag('js', new Date());
+    gtag('config', 'G-ZQ1KPXKNYR');
+  </script>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Sr | Portfolio</title>
-  <meta name="description"
-    content="Sr's personal portfolio showcasing academic interests and projects in economics and education technology.">
+  <title>Sr | 経済学</title>
+  <meta name="description" content="経済学部4年 Sr の研究ページです。研究内容、発表、発信活動を載せています。">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;700&family=Zen+Kaku+Gothic+New:wght@400;500&display=swap">
   <link rel="stylesheet" href="style.css">
+  <link rel="alternate" hreflang="ja" href="index.html">
+  <link rel="alternate" hreflang="en" href="en/index.html">
 </head>
 
 <body>
-  <div class="container">
-    <h1>Sr</h1>
+  <div class="page">
 
-    <p>Welcome to my portfolio website.</p>
+    <header class="side">
+      <img src="images/icon.jpg" alt="月に手を伸ばす人物のシルエット" class="avatar">
+      <h1 class="name">Sr</h1>
+      <p class="role">経済学部 4年</p>
 
-    <div class="menu">
-      <a href="profile-ja.html">プロフィール（日本語）</a>
-      <a href="profile-en.html">Profile (English)</a>
-      <a href="works.html">制作物</a>
-      <a href="note.html">note</a>
-      <a href="https://github.com/Sr-econ04" target="_blank">GitHub</a>
-      <a href="contact.html">お問い合わせ</a>
-    </div>
+      <nav class="toc" aria-label="ページ内の目次">
+        <a href="#about">自己紹介</a>
+        <a href="#research">研究</a>
+        <a href="#outreach">発信活動</a>
+        <a href="#interests">関心領域</a>
+        <a href="#activities">発表・受賞</a>
+        <a href="#contact">連絡先</a>
+      </nav>
+
+      <p class="lang"><span aria-current="page">日本語</span> ／ <a href="en/index.html" lang="en" hreflang="en">English</a></p>
+    </header>
+
+    <main class="main">
+
+      <section id="about">
+        <p>
+          経済学部の4年生です（半年間休学したため、実質3年生です）。教育に関心があります。研究では、計量経済学の手法を用いた実証分析を行ってきました。マクロセオリーにも興味を持っています。
+        </p>
+        <p>
+          将来は、経済学の面白さを専門外の方に伝えるサイエンスコミュニケーターになりたいと考えています。
+        </p>
+      </section>
+
+      <section id="research">
+        <h2>これまでの研究</h2>
+
+        <article class="study">
+          <h3>なぜ、あの曲は聴かれ続ける？</h3>
+          <p class="study-sub">コード進行の複雑性と持続ヒットの実証分析（2026年、インゼミ）</p>
+          <p>
+            音楽は、聴くまで品質を判断しにくい経験財です。複雑なコード進行は意外性による効用をもたらす一方で、楽曲の構造を理解するまでの学習コストも高めます。本研究では、和声的複雑性と年間チャートへの通算ランクイン回数との関係を分析し、どちらの効果が優勢かを検証しました。
+          </p>
+          <dl class="study-facts">
+            <div>
+              <dt>データ</dt>
+              <dd>Billboard JAPAN Hot 100 年間チャート（2008–2025年）にランクインした787曲。コードデータは Songle API から取得</dd>
+            </div>
+            <div>
+              <dt>指標</dt>
+              <dd>使用コードの複雑さ・転調・進行パターンの多様性の3側面から、和声的複雑性を7指標で測定</dd>
+            </div>
+            <div>
+              <dt>手法</dt>
+              <dd>ゼロ切断ポアソン回帰（アーティスト単位のクラスター頑健標準誤差）</dd>
+            </div>
+          </dl>
+        </article>
+      </section>
+
+      <section id="outreach">
+        <h2>発信活動</h2>
+        <p>
+          <a href="https://note.com/sr_rouge" target="_blank" rel="noopener">note</a> にて、経済学や研究に関する記事を不定期に公開しています。ご質問も受け付けています。
+        </p>
+      </section>
+
+      <section id="interests">
+        <h2>関心領域</h2>
+        <p class="keywords">教育経済学、教育工学、サイエンスコミュニケーション、マクロ経済理論、計量経済学</p>
+      </section>
+
+      <section id="activities">
+        <h2>発表・受賞</h2>
+
+        <h3>発表</h3>
+        <ol class="records">
+          <li>
+            <span class="rec-date">2026.12</span>
+            <span class="rec-body">
+              <span class="rec-title">なぜ、あの曲は聴かれ続ける？―コード進行の複雑性と持続ヒットの実証分析―</span>
+              <span class="rec-award">B教室 グランプリ受賞</span>
+              <span class="rec-meta">第56回インナーゼミナール大会（2026年12月5日）／
+                <a href="https://kobe-konan.jp/econ_keizaigakkai/timeschedule2026.html" target="_blank" rel="noopener">プログラム</a></span>
+            </span>
+          </li>
+        </ol>
+
+      </section>
+
+      <section id="contact">
+        <h2>連絡先</h2>
+        <dl class="contact">
+          <div>
+            <dt>メール</dt>
+            <dd><a href="mailto:Srecon04@gmail.com">Srecon04[at]gmail.com</a></dd>
+          </div>
+          <div>
+            <dt>X</dt>
+            <dd><a href="https://x.com/Sr_rouge" target="_blank" rel="noopener">@Sr_rouge</a></dd>
+          </div>
+        </dl>
+      </section>
+
+      <footer class="foot">
+        <p class="updated">このサイトでは、アクセス状況の把握のために Google アナリティクスを利用しています。データの扱いについては <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">Google のポリシー</a> をご覧ください。</p>
+        <p class="updated">最終更新 2026年12月</p>
+      </footer>
+    </main>
+
   </div>
+
 </body>
 
 </html>
