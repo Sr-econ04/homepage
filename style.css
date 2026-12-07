@@ -1,25 +1,9 @@
-/* =========================================================
-   Sr — research homepage
-   美術館の展示室と作品キャプションをモチーフにした、
-   白い壁・墨色の文字・赤ひとつ、の設計。
-   ========================================================= */
-
 :root {
-  --wall: #f6f6f4;        /* 展示室の壁 */
-  --ink: #22252d;         /* 本文 */
-  --ink-sub: #5a5f6b;     /* 補足文（壁の上でコントラスト比 6:1 以上） */
-  --rule: #d8dadf;        /* 罫線 */
-  --red: #b3202f;         /* 好きな色：深い赤。強調はこれだけ */
-  --night: #353a47;       /* アイコンの夜空の色 */
-
+  --wall: #f6f6f4;          --ink: #22252d;           --ink-sub: #5a5f6b;       --rule: #d8dadf;          --red: #b3202f;           --night: #353a47;       
   --serif: "Shippori Mincho", "Hiragino Mincho ProN", "Yu Mincho", serif;
   --sans: "Zen Kaku Gothic New", "Hiragino Sans", "Noto Sans JP", "Yu Gothic", sans-serif;
 
-  --step-0: 1rem;         /* 16px 本文 */
-  --step-1: 1.25rem;      /* 20px 小見出し */
-  --step-2: 1.5rem;       /* 24px 見出し */
-  --step-3: 2.75rem;      /* 44px 名前 */
-}
+  --step-0: 1rem;           --step-1: 1.25rem;        --step-2: 1.5rem;         --step-3: 2.75rem;      }
 
 *,
 *::before,
@@ -62,8 +46,6 @@ a:focus-visible {
   outline-offset: 3px;
   border-radius: 2px;
 }
-
-/* ---------- レイアウト：左に名札、右に展示 ---------- */
 
 .page {
   display: grid;
@@ -134,8 +116,6 @@ a:focus-visible {
   color: var(--ink);
 }
 
-/* ---------- 本文 ---------- */
-
 .main section {
   padding-bottom: 3.5rem;
   margin-bottom: 3.5rem;
@@ -193,7 +173,6 @@ h2 + h3 {
   font-size: 0.9375rem;
 }
 
-/* 研究関心 */
 .interests {
   margin: 0;
 }
@@ -227,7 +206,6 @@ h2 + h3 {
   margin: 0 !important;
 }
 
-/* 連絡先 */
 .contact {
   margin: 0;
 }
@@ -248,9 +226,6 @@ h2 + h3 {
   word-break: break-all;
 }
 
-
-
-/* 研究 */
 .study h3 {
   margin: 0;
   font-size: 1.375rem;
@@ -282,7 +257,6 @@ h2 + h3 {
   margin: 0;
 }
 
-/* 発表・論文 */
 .records {
   list-style: none;
   margin: 0 0 2.5rem;
@@ -326,8 +300,6 @@ h2 + h3 {
   color: var(--ink-sub);
   font-size: 0.8125rem;
 }
-
-/* ---------- スマートフォン ---------- */
 
 @media (max-width: 820px) {
   .page {
