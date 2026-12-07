@@ -5,15 +5,6 @@
 
 🔗 **URL**: https://sr-econ04.github.io/homepage/index.html
 
-## ページ構成
-
-- `index.html` ― トップページ
-- `profile-ja.html` ― プロフィール（日本語）
-- `profile-en.html` ― Profile（English）
-- `works.html` ― 制作物一覧
-- `note.html` ― note
-- `contact.html` ― お問い合わせ
-
 ## Contact
 
-ご質問・ご連絡は `contact.html` に記載のメールアドレスまでお願いします。
+ご質問・ご連絡は記載のメールアドレスまでお願いします。
