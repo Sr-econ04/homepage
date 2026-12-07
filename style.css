@@ -20,6 +20,8 @@ html {
 }
 
 body {
+  line-break: strict;
+  overflow-wrap: anywhere;
   margin: 0;
   background: var(--wall);
   color: var(--ink);
@@ -223,7 +225,6 @@ h2 + h3 {
 
 .contact dd {
   margin: 0;
-  word-break: break-all;
 }
 
 .study h3 {
@@ -343,4 +344,33 @@ h2 + h3 {
     grid-template-columns: 1fr;
     gap: 0;
   }
+}
+
+:lang(ja) p,
+:lang(ja) dd,
+:lang(ja) .rec-title,
+:lang(ja) .rec-meta,
+:lang(ja) h2,
+:lang(ja) h3 {
+  word-break: auto-phrase;
+}
+
+html:not(:lang(ja)) p,
+html:not(:lang(ja)) dd {
+  text-wrap: pretty;
+}
+
+h1,
+h2,
+h3,
+.study-sub {
+  text-wrap: balance;
+}
+
+.nw {
+  white-space: nowrap;
+}
+
+.contact dd {
+  overflow-wrap: anywhere;
 }
